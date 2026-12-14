@@ -1,2 +1,17 @@
-# codealpha_tasks
-My C++ Programming Internship Projects at CodeAlpha
+# CodeAlpha C++ Programming Internship
+
+**Intern:** C++ Programming Intern
+
+## Projects
+
+1. **CGPA Calculator** – Calculates semester GPA and CGPA.
+2. **Login and Registration System** – Allows users to register and log in.
+3. **Sudoku Solver** – Solves Sudoku puzzles.
+4. **Banking System** – Manages basic banking operations.
+
+## Technologies Used
+- C++
+- Dev-C++
+
+## Internship
+CodeAlpha C++ Programming Internship – December 2026
